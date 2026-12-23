@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LABKOM UMRAH</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+        <a href="#beranda" class="logo">
+            <span class="logo-icon"><i class="fa-solid fa-desktop"></i></span>
+            <span>LABKOM <b>UMRAH</b></span>
+        </a>
+        <nav class="nav-menu" id="navMenu">
+            <a href="#beranda" class="active">Beranda</a>
+            <a href="#layanan">Layanan</a>
+            <a href="#jadwal">Jadwal</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+        <button class="menu-toggle" id="menuToggle">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </div>
+</header>
+
+<section class="hero" id="beranda">
+    <div class="container hero-content">
+        <div class="hero-text">
+            <span class="hero-label">
+                <i class="fa-solid fa-graduation-cap"></i>
+                Layanan Akademik UMRAH
+            </span>
+            <h1>Layanan Laboratorium <span>Komputer</span></h1>
+            <p>Temukan berbagai layanan laboratorium komputer untuk mendukung kegiatan akademik, praktikum, serta kebutuhan teknologi informasi mahasiswa.</p>
+            <div class="hero-buttons">
+                <a href="#jadwal" class="btn btn-primary">Lihat Jadwal <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#kontak" class="btn btn-outline">Ajukan Peminjaman</a>
+            </div>
+        </div>
+        <div class="hero-image-wrapper">
+            <img src="labkom-figma-hd.jpg" alt="Laboratorium Komputer UMRAH" class="hero-image">
+        </div>
+    </div>
+</section>
+
+<section class="services section" id="layanan">
+    <div class="container">
+        <div class="section-heading">
+            <span class="section-label">LAYANAN KAMI</span>
+            <h2>Jelajahi Layanan LabKom</h2>
+            <p>Temukan layanan laboratorium sesuai kebutuhan akademik dan praktikum Anda.</p>
+        </div>
+
+        <div class="search-panel">
+            <form id="searchForm" class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" placeholder="Cari layanan...">
+                <button type="submit" class="search-button">Cari</button>
+            </form>
+
+            <div class="filter-area">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="semua">Semua</button>
+                    <button class="filter-btn" data-filter="akademik">Akademik</button>
+                    <button class="filter-btn" data-filter="fasilitas">Fasilitas</button>
+                    <button class="filter-btn" data-filter="dukungan">Dukungan</button>
+                </div>
+                <button class="reset-btn" id="resetButton">Reset</button>
+            </div>
+        </div>
+
+        <div class="service-grid" id="serviceGrid">
+            <article class="service-card" data-category="akademik">
+                <div class="service-icon"><i class="fa-regular fa-calendar-days"></i></div>
+                <span class="service-category">AKADEMIK</span>
+                <h3>Jadwal Praktikum</h3>
+                <p>Lihat informasi sesi praktikum yang tersedia dan persiapkan kegiatan belajarmu.</p>
+                <a href="#jadwal" class="service-link">Lihat Jadwal <i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+
+            <article class="service-card" data-category="fasilitas">
+                <div class="service-icon"><i class="fa-solid fa-building"></i></div>
+                <span class="service-category">FASILITAS</span>
+                <h3>Peminjaman Ruang</h3>
+                <p>Pelajari layanan permintaan penggunaan laboratorium untuk kegiatan akademik.</p>
+                <a href="#kontak" class="service-link">Ajukan Peminjaman <i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+
+            <article class="service-card" data-category="dukungan">
+                <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                <span class="service-category">DUKUNGAN</span>
+                <h3>Bantuan Perangkat Lunak</h3>
+                <p>Cari bantuan penggunaan perangkat lunak yang dibutuhkan selama praktikum.</p>
+                <a href="#kontak" class="service-link">Minta Bantuan <i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+        </div>
+        <p class="empty-message" id="emptyMessage">Layanan tidak ditemukan.</p>
+    </div>
+</section>
+
+<section class="information section">
+    <div class="container information-grid">
+
+        <div class="schedule-section" id="jadwal">
+            <span class="section-label">INFORMASI JADWAL</span>
+            <h2>Jadwal Layanan Laboratorium</h2>
+            <p class="information-description">Berikut jadwal layanan laboratorium komputer.</p>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr><th>Layanan</th><th>Hari</th><th>Waktu</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Konsultasi HTML dan CSS</td><td>Senin</td><td>13.00–15.00</td></tr>
+                        <tr><td>Peminjaman Ruang</td><td>Selasa–Kamis</td><td>09.00–15.00</td></tr>
+                        <tr><td>Bantuan Perangkat Lunak</td><td>Jumat</td><td>09.00–12.00</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="schedule-note">
+                <i class="fa-solid fa-circle-info"></i>
+                <p>Jadwal dapat berubah sesuai kegiatan akademik laboratorium.</p>
+            </div>
+        </div>
+
+        <div class="contact-section" id="kontak">
+            <div class="contact-card">
+                <span class="section-label">HUBUNGI KAMI</span>
+                <h2>Formulir Permintaan Layanan</h2>
+                <p>Isi formulir untuk mengajukan permintaan layanan laboratorium.</p>
+
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="nama@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="topik">Topik</label>
+                        <select id="topik" required>
+                            <option value="">Pilih topik layanan</option>
+                            <option>Konsultasi</option>
+                            <option>Peminjaman Ruang</option>
+                            <option>Bantuan Perangkat Lunak</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="pesan">Pesan</label>
+                        <textarea id="pesan" rows="4" placeholder="Tuliskan kebutuhan Anda..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Kirim Pesan <i class="fa-solid fa-paper-plane"></i></button>
+                    <p id="formMessage" class="form-message"></p>
+                </form>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <div class="footer-brand">
+            <a href="#beranda" class="logo footer-logo">
+                <span class="logo-icon"><i class="fa-solid fa-desktop"></i></span>
+                <span>LABKOM <b>UMRAH</b></span>
+            </a>
+            <p>Layanan laboratorium komputer untuk mendukung kegiatan akademik dan teknologi informasi.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Navigasi</h4>
+            <a href="#beranda">Beranda</a>
+            <a href="#layanan">Layanan</a>
+            <a href="#jadwal">Jadwal</a>
+            <a href="#kontak">Kontak</a>
+        </div>
+
+        <div class="footer-contact">
+            <h4>Informasi</h4>
+            <p><i class="fa-solid fa-location-dot"></i> Universitas Maritim Raja Ali Haji</p>
+            <p><i class="fa-solid fa-envelope"></i> Laboratorium Komputer</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container">© 2026 LABKOM UMRAH. All Rights Reserved.</div>
+    </div>
+</footer>
+
+<script src="JS/script.js"></script>
+</body>
+</html>
